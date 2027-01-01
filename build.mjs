@@ -1141,6 +1141,7 @@ function renderDossierHtml(c) {
   const jsonLd = {
     "@context": "https://schema.org",
     "@type": "Dataset",
+    license: "https://creativecommons.org/licenses/by/4.0/",
     name: `${c.corridor_id} — ${c.corridor_label} Scope 3 Cat 6 Reconciliation`,
     description: `ISO 14083 WTW (${c.co2_iso14083_kg} kg), UK DESNZ WTW/TTW (${c.co2_defra_kg}/${c.co2_defra_ttw_kg} kg), and ICAO ICEC (${c.co2_icao_kg} kg) reconciliation for ${c.corridor_id}.`,
     url,
